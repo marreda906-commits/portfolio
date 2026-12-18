@@ -577,6 +577,91 @@ const projectEntries: Project[] = [
       { "src": "/projects/maintenance-preventive-lafarge/25.webp", "caption": "Extrait de la fiche d’aide à la maintenance : organes, modes de défaillance, causes, effets et périodicités proposées.", "alt": "Fiche d’aide à la maintenance préventive de la station de remplissage HAVER.", "width": 597, "height": 632, "illustration": false, "sourceId": 25 },
       { "src": "/home/20.webp", "caption": "Photographie de terrain prise pendant le stage chez LafargeHolcim Maroc.", "alt": "Mohamed Reda Marzouq sur le site industriel LafargeHolcim.", "width": 960, "height": 1280, "illustration": false, "sourceId": 20 }
     ]
+  },
+  {
+    "slug": "habilis",
+    "title": "Étude et dimensionnement électrique BT d’un malaxeur industriel – HABILIS",
+    "context": "ENSAM Meknès · Électrotechnique & BT",
+    "date": "2026",
+    "category": "Énergie & commande",
+    "visual": "energy",
+    "summary": "Analyse de la distribution triphasée BT, dimensionnement sous Caneco BT, protections, départs-moteurs, variateur ATV18 et interverrouillages de sécurité.",
+    "tags": [
+      "Caneco BT",
+      "Distribution BT",
+      "ATV18",
+      "Protections & sélectivité",
+      "Automatismes"
+    ],
+    "objective": "Analyser la distribution électrique BT triphasée d’un malaxeur industriel, dimensionner les protections et câbles sous Caneco BT et vérifier les chaînes de commande, de variation de vitesse et de sécurité.",
+    "work": [
+      "Analyse de la distribution triphasée BT : interrupteur général Q0, disjoncteur NS100N Vigi Q1, jeu de barres L1/L2/L3/N et double alimentation de commande 24 V AC (réseau T1 160 VA et secourue via onduleur Pulsar A1 / T2).",
+      "Étude des trois départs de puissance (folio 004) : malaxeur M1 (230 V triphasé triangle, 90 W) via Q10, A1, KM1 et variateur ATV18 ; couvercle M2 (400 V triphasé étoile, 90 W) via Q2, inverseurs KM22/KM21 et relais thermique F2 ; chauffage R1–R3 (3 × 250 W en étoile avec neutre) via Q3 et KM3.",
+      "Dimensionnement sous Caneco BT : bilan de puissance, sections de câbles, courts-circuits, choix et sélectivité des protections électriques.",
+      "Étude des contacteurs, relais thermiques, variateur ATV18 (sélection de vitesses via K0 et entrées logiques LI3/LI4), automatismes (Modicon TSX Micro 37-22, régulation PT100 / %Q2.4) et interverrouillages de sécurité (porte S0/S10, maintien S11, arrêts d’urgence S1–S3, fin de course FDC BAS, capteur pale DET/KDET, synthèse défaut HA3 et consignation VAT)."
+    ],
+    "scope": "Étude électrique BT et analyse du dossier machine HABILIS à l’ENSAM Meknès : distribution triphasée, départs-moteurs, variateur ATV18, sécurités et démarche de consignation. Les notes de calcul détaillées Caneco BT ne sont pas jointes au dossier TP.",
+    "steps": [
+      "Architecture BT & jeu de barres",
+      "Bilan & dimensionnement Caneco BT",
+      "Protections, contacteurs & ATV18",
+      "Interverrouillages & consignation"
+    ],
+    "background": "Le système HABILIS est une maquette industrielle de malaxeur associant une armoire de distribution (MD1AA513), une partie opérative (MD1AA514 : cuve chauffée, pale et couvercle motorisés) et un pupitre d’automatisme (MD1AA516). L’étude relie l’implantation physique de l’armoire aux schémas électriques BT dans une perspective de dimensionnement, de sécurité et de maintenance.",
+    "outcomes": "Le dossier technique documente l’architecture complète de puissance et de commande, le câblage réel de l’armoire, les schémas Telemecanique (folios 003–007 et 014) ainsi que les conditions d’autorisation, de continuité sur onduleur et de consignation électrique.",
+    "status": "Étude électrique BT & dossier machine",
+    "details": [
+      { "title": "Architecture BT & Caneco BT", "body": "Distribution triphasée en aval de Q0/Q1 sur jeu de barres L1/L2/L3/N vers trois départs (malaxeur M1 90 W, couvercle M2 90 W, chauffage 3 × 250 W). Le dimensionnement sous Caneco BT couvre le bilan de puissance, le calcul des câbles, les courants de court-circuit et la sélectivité des protections." },
+      { "title": "Protections, contacteurs & ATV18", "body": "Protection générale par disjoncteur NS100N Vigi Q1 (bobine MN 24 V), sectionneurs-fusibles Q10/Q3, disjoncteur magnétique Q2 et relais thermique F2. Le variateur ATV18 (A10) génère du triphasé à fréquence variable pour M1 à partir d’une alimentation monophasée secourue, avec vitesses sélectionnées par K0 sur LI3/LI4." },
+      { "title": "Automatismes & interverrouillages", "body": "Double commande 24 V AC (réseau T1 / relais K02 et secourue onduleur A1 / T2 / relais KA0). La sécurité repose sur le contact de porte S0/S10 (HS/ES), le sélecteur S11, les arrêts d’urgence S1–S3, le fin de course couvercle FDC BAS, le capteur de pale DET/KDET et la synthèse défaut HA3." }
+    ],
+    "cover": {
+      "src": "/projects/habilis/01-couverture.webp",
+      "caption": "Mohamed Reda Marzouq devant le malaxeur industriel HABILIS (à gauche) et l’armoire électrique ouverte (à droite).",
+      "alt": "Mohamed Reda Marzouq entre le malaxeur industriel HABILIS et son armoire électrique câblée.",
+      "width": 1920,
+      "height": 1440,
+      "illustration": false,
+      "sourceId": 30
+    },
+    "gallery": [
+      {
+        "src": "/projects/habilis/01-couverture.webp",
+        "caption": "Mohamed Reda Marzouq devant le malaxeur industriel HABILIS (à gauche) et l’armoire électrique ouverte (à droite).",
+        "alt": "Mohamed Reda Marzouq entre le malaxeur industriel HABILIS et son armoire électrique câblée.",
+        "width": 1920,
+        "height": 1440,
+        "illustration": false,
+        "sourceId": 30
+      },
+      {
+        "src": "/projects/habilis/02-armoire-interieure.webp",
+        "caption": "Vue frontale de l’armoire électrique HABILIS câblée : disjoncteur Q1, transformateurs T1/T2, jeu de barres sous capot, départs Malaxeur / Couvercle / Chauffage et variateur ATV18.",
+        "alt": "Intérieur câblé de l’armoire électrique HABILIS avec jeu de barres, contacteurs, relais thermiques et variateur ATV18.",
+        "width": 1440,
+        "height": 1920,
+        "illustration": false,
+        "sourceId": 31
+      },
+      {
+        "src": "/projects/habilis/03-schema-puissance.png",
+        "caption": "Schéma de puissance Telemecanique (folio 004) : distribution L1/L2/L3/N vers les trois départs (M1 Malaxeur via Q10/A1/KM1/A10, M2 Couvercle via Q2/KM22/KM21/F2, Chauffage R1–R3 via Q3/KM3).",
+        "alt": "Schéma électrique de puissance des trois départs de l’armoire HABILIS.",
+        "width": 1192,
+        "height": 832,
+        "illustration": false,
+        "sourceId": 32
+      },
+      {
+        "src": "/projects/habilis/04-implantation-armoire.png",
+        "caption": "Plan d’implantation constructeur de l’armoire intérieure (folio 014, Telemecanique) : repérage des constituants et goulottes.",
+        "alt": "Plan d’implantation constructeur de l’armoire électrique HABILIS.",
+        "width": 812,
+        "height": 615,
+        "illustration": false,
+        "sourceId": 33
+      }
+    ]
   }
 ];
 
@@ -584,6 +669,7 @@ const preferredProjectOrder = [
   "inspection-sertissages",
   "supervision-energetique",
   "maintenance-preventive-lafarge",
+  "habilis",
   "banc-moteur",
   "batterie-ve",
   "axe-cnc",
